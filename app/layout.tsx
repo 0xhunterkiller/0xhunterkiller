@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   icons: { icon: "/favicon.ico" },
   metadataBase: new URL("https://0xhunterkiller.kernel9.com/"),
   openGraph: {
-    title: "Saai Sudarsanan — Portfolio",
+    title: "Saai Sudarsanan - Portfolio",
     description: "Hi, I am Saai Sudarsanan and this is my portfolio!",
     images: ["/og/portfolio.png"],
   },

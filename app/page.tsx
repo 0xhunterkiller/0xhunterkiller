@@ -56,7 +56,7 @@ export default function Home() {
       >
         Building{" "}
         <span className="text-white font-semibold">AI-powered infrastructure</span> that
-        handles <span className="text-cyan-400 font-semibold">1M+ RPM</span> — and the
+        handles <span className="text-cyan-400 font-semibold">1M+ RPM</span>, and the
         ops tooling to manage it. Three promotions in three years at{" "}
         <span className="text-white font-semibold">Swym</span>. Currently pursuing{" "}
         <span className="text-blue-400">OMSCS at Georgia Tech</span>.
@@ -104,7 +104,7 @@ export default function Home() {
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1.5 text-gray-600 hover:text-gray-400 px-4 py-2.5 transition-colors font-mono text-xs"
         >
-          <Github className="w-3.5 h-3.5" /> github ↗
+          <Github className="w-3.5 h-3.5" /> github
         </Link>
         <Link
           href={siteConfig.social.linkedin}
@@ -112,11 +112,11 @@ export default function Home() {
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1.5 text-gray-600 hover:text-gray-400 px-4 py-2.5 transition-colors font-mono text-xs"
         >
-          <Linkedin className="w-3.5 h-3.5" /> linkedin ↗
+          <Linkedin className="w-3.5 h-3.5" /> linkedin
         </Link>
       </motion.div>
 
-      {/* Alfred Feature Card */}
+      {/* Featured project card */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -172,7 +172,7 @@ export default function Home() {
           rel="noopener noreferrer"
           className="font-mono text-xs text-gray-700 hover:text-gray-500 transition-colors"
         >
-          medium ↗
+          medium
         </Link>
       </motion.footer>
     </main>

@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About Me",
-  description: "Learn more about Saai Sudarsanan — career, skills, and journey.",
+  description: "Learn more about Saai Sudarsanan: career, skills, and journey.",
   openGraph: {
-    title: "Saai Sudarsanan — About Me",
+    title: "Saai Sudarsanan - About Me",
     description:
       "Get to know me here, Saai Sudarsanan.",
     images: ["/og/portfolio.png"],

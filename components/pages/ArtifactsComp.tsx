@@ -58,7 +58,7 @@ export default function Artifacts() {
         <p className="text-gray-500 mt-3 max-w-xl text-sm leading-relaxed">
           Single-file interactive pages, generated and then tuned until the
           concept actually clicked. Each one is a self-contained thing I built to
-          understand something — kept here in case it helps someone else.
+          understand something, kept here in case it helps someone else.
         </p>
       </div>
 

@@ -27,52 +27,52 @@ export const timelineData: TimelineYear[] = [
         tags: ["Career Growth", "Leadership"],
       },
       {
-        title: "Alfred — Internal AI Ops Assistant",
+        title: "Internal AI Ops Assistant",
         date: "Apr 2026",
         description:
-          "Built Swym's AI operations assistant from scratch in ~9 days. Gemini 2.5 Flash agentic loop with MCP access to Kubernetes, Prometheus, Jaeger, OpenSearch, ClickHouse, and GitHub. Thread-level memory, long-term memory on PVC, human approval gates, proactive idle research. GitHub Actions CI/CD for all three services.",
+          "Built Swym's AI operations assistant from scratch in ~9 days. A Gemini agentic loop in Slack that uses the UCG for observability context to triage alerts and act as a first responder. Thread-level memory, long-term memory, human approval gates, proactive idle research. GitHub Actions CI/CD for each of its services.",
         tags: ["Gemini", "MCP", "Kubernetes", "Slack", "Redis Streams", "Python"],
       },
       {
-        title: "MCP-Gateway for Observability",
+        title: "UCG - Unified Context Gateway",
         date: "Mar 2026",
         description:
-          "Built a FastMCP-based unified gateway exposing Jaeger, OpenSearch, and Prometheus as a single AI tool endpoint. PII redaction middleware. Used as the backbone for Alfred and the AI auto-rightsizing agent.",
+          "Built the UCG, a single FastMCP endpoint that gives AI agents scoped access to observability data, with PII redaction before responses reach the LLM. The shared tool layer behind the AI ops assistant and the AI auto-rightsizing agent.",
         tags: ["MCP", "FastMCP", "Observability", "PII Redaction"],
       },
       {
-        title: "AG4C Migration — $120/day Saved",
+        title: "Application Gateway for Containers Migration - $120/day Saved",
         date: "Feb 2026",
         description:
-          "Migrated swym-store (all tiers) to Azure Application Gateway for Containers using the Kubernetes Gateway API. Provisioned 4 AG4C instances with full Gateway API config, TLS policies, and certificates. Saved $120/day.",
-        tags: ["Azure AG4C", "Gateway API", "Cost Optimization"],
+          "Moved the core customer-facing application onto Azure Application Gateway for Containers using the Kubernetes Gateway API, with full Gateway API config, TLS policies, and certificates. Saved $120/day.",
+        tags: ["Application Gateway for Containers", "Gateway API", "Cost Optimization"],
       },
       {
         title: "AI Auto-Rightsizing Agent",
         date: "Mar 2026",
         description:
-          "Implemented an AI agent connected to MCP-Gateway and GitHub Copilot that queries Prometheus for CPU/memory metrics and automatically rightsizes Kubernetes container resources via the Helm charts repo.",
+          "Implemented an AI agent connected to the UCG and GitHub Copilot that reads CPU and memory usage and automatically rightsizes Kubernetes container resources via the Helm charts repo.",
         tags: ["AI Agents", "Prometheus", "Kubernetes", "Resource Optimization"],
       },
       {
-        title: "K8s Cluster Upgrade v1.33 → v1.34",
+        title: "Kubernetes Cluster Upgrades",
         date: "Mar 2026",
         description:
-          "Upgraded production and operations AKS clusters, including ArgoRollouts. Preceded by 7 days of API access log collection and TB-scale log analysis on a self-hosted ClickHouse DB.",
+          "Upgraded production and operations AKS clusters, including Argo Rollouts. Preceded by a week of API access log collection and large-scale log analysis on a self-hosted ClickHouse DB.",
         tags: ["Kubernetes", "AKS", "ClickHouse", "Upgrades"],
       },
     ],
   },
   {
     year: "2025",
-    role: "Software Engineer I → Senior Software Engineer I",
+    role: "Software Engineer I",
     organization: "Swym Corporation",
     highlights: [
       {
         title: "Promoted to Software Engineer I",
         date: "Jan 2025",
         description:
-          "Promoted from Associate Software Engineer. Also created ilogu3000 — a benchmarking tool for Clojure logging frameworks that identified significant CPU overhead from pretty-printing in production.",
+          "Promoted from Associate Software Engineer. Also created ilogu3000, a benchmarking tool for Clojure logging frameworks that identified significant CPU overhead from pretty-printing in production.",
         tags: ["Career Growth", "Clojure", "JVM"],
         link: {
           label: "ilogu3000 on GitHub",
@@ -80,32 +80,32 @@ export const timelineData: TimelineYear[] = [
         },
       },
       {
-        title: "swym-store Migration to Kubernetes",
+        title: "Core Application Migration to Kubernetes",
         date: "Feb 2025",
         description:
-          "Migrated our most critical application — swym-store — to Kubernetes across all 5 tiers. Set up new app gateway and ingress controllers, rewrote td-agent config to fluentd socket-based input, added Log4j2 changes, and built a Python genConfig init container.",
+          "Migrated our most critical application to Kubernetes across all tiers. Set up a new app gateway and ingress controllers, moved log shipping from td-agent to fluentd socket-based input, updated Log4j2 config, and built a Python init container for config generation.",
         tags: ["Kubernetes", "Fluentd", "Log4j2", "App Gateway"],
       },
       {
         title: "Zero-Downtime Deployments",
         date: "Mar 2025",
         description:
-          "Eliminated deployment-related failed requests on swym-store. Root cause: readiness probe passing before all endpoints were ready. Fixed via readinessProbeDelay, preStop hook tuning, and AGIC lifecycle annotations.",
+          "Zero failed requests during deployments of the core application, through tuned readiness probe delays, preStop hooks, and AGIC lifecycle annotations for clean traffic draining.",
         tags: ["Kubernetes", "Deployment Strategy", "Zero Downtime", "Lifecycle Hooks"],
       },
       {
-        title: "AI Transformation Lead — Operations Cohort",
+        title: "AI Transformation Lead - Operations Cohort",
         date: "Jul 2025",
         description:
-          "Named lead for AI transformation efforts in the operations engineering cohort. Led LangGraph and LangChain explorations, built Slack deployment bots, and drove the AI ops strategy that would later become Alfred.",
+          "Named lead for AI transformation efforts in the operations engineering cohort. Led LangGraph and LangChain explorations, built Slack deployment bots, and drove the AI ops strategy that later became the internal AI ops assistant.",
         tags: ["AI", "LangGraph", "LangChain", "Leadership"],
       },
       {
-        title: "Full Infrastructure Modernization — 3 New AKS Clusters",
-        date: "Jun–Sep 2025",
+        title: "Full Infrastructure Modernization - 3 New AKS Clusters",
+        date: "Jun - Sep 2025",
         description:
-          "Built 3 new AKS clusters (prod, staging, ops) with workload identities, VNets, DNS Zones, and Azure AD SSO on ArgoCD. Migrated all platform workloads via v2 Helm charts. New FluentBit agent-aggregator logging architecture.",
-        tags: ["AKS", "ArgoCD", "Helm v2", "FluentBit", "Terraform", "Workload Identity"],
+          "Built 3 new AKS clusters (prod, staging, ops) with workload identities, VNets, DNS Zones, and Azure AD SSO on ArgoCD. Migrated all platform workloads via new Helm charts. New FluentBit agent-aggregator logging architecture.",
+        tags: ["AKS", "ArgoCD", "Helm", "FluentBit", "Terraform", "Workload Identity"],
       },
       {
         title: "Self-Serve Monitoring Platform (Thanos + kube-prometheus-stack)",
@@ -115,18 +115,18 @@ export const timelineData: TimelineYear[] = [
         tags: ["Thanos", "Prometheus Operator", "Alertmanager", "kube-prometheus-stack"],
       },
       {
-        title: "BFCM 2025 — 1.01M Peak RPM",
+        title: "BFCM 2025 - 1.01M Peak RPM",
         date: "Nov 2025",
         description:
-          "Handled Black Friday/Cyber Monday peak traffic of 1.01 million RPM on Kubernetes with full observability. Resolved a live P0 incident caused by slow AGIC pod IP updates — migrated pods to a new app gateway and provisioned new subnets under load.",
-        tags: ["Kubernetes", "BFCM", "1M+ RPM", "Incident Response", "Azure"],
+          "Handled Black Friday/Cyber Monday peak traffic of 1.01 million RPM on Kubernetes with full observability, resolving production issues live during the peak.",
+        tags: ["Kubernetes", "BFCM", "1M+ RPM", "Production Operations", "Azure"],
       },
       {
-        title: "Penetration Testing Remediation",
+        title: "External Security Review Follow-Through",
         date: "May 2025",
         description:
-          "Acted on vulnerability report from an external penetration testing team. Fixed multiple web application vulnerabilities — HTTP header misconfigurations and security misconfigurations — across production systems.",
-        tags: ["Security", "Penetration Testing", "Vulnerability Remediation"],
+          "Acted on findings from an external security review and drove the fixes across production web applications.",
+        tags: ["Security", "Remediation"],
       },
     ],
   },
@@ -137,7 +137,7 @@ export const timelineData: TimelineYear[] = [
     highlights: [
       {
         title: "Infra Cost Reduction ~30%",
-        date: "Jan–Mar 2024",
+        date: "Jan - Mar 2024",
         description:
           "Moved staging workloads to Azure Spot VMs, implemented OpenSearch hard-disk storage in place of SSDs, introduced ILM policies, and right-sized resources. ~30% infra cost reduction.",
         tags: ["Azure Spot VMs", "Cost Optimization", "OpenSearch ILM", "Rightsizing"],
@@ -182,24 +182,24 @@ export const timelineData: TimelineYear[] = [
         tags: ["Appsmith", "Azure App Config", "Python", "Self-Serve Tools"],
       },
       {
-        title: "K8s Production Cluster Upgrade v1.27 → v1.28",
+        title: "Kubernetes Production Cluster Upgrade",
         date: "Nov 2024",
         description:
-          "Upgraded the production cluster and set up Pod Disruption Budgets (PDBs) for all apps and ingress gateways to prevent node eviction issues during future upgrades.",
+          "Upgraded the production cluster and set up Pod Disruption Budgets (PDBs) for all apps and ingress gateways so workloads stay available through node drains in future upgrades.",
         tags: ["Kubernetes", "AKS", "PDB", "Upgrades"],
       },
     ],
   },
   {
     year: "2023",
-    role: "Intern → Associate Software Engineer (Full-Time)",
+    role: "Intern to Associate Software Engineer (Full-Time)",
     organization: "Swym Corporation",
     highlights: [
       {
         title: "Joined Swym as Backend Infrastructure Intern",
         date: "Jan 2023",
         description:
-          "Onboarding, Clojure training, and first project — swym-changelog built with Gatsby and Shopify Polaris.",
+          "Onboarding, Clojure training, and first project: a product changelog site built with Gatsby and Shopify Polaris.",
         tags: ["Clojure", "Gatsby", "Onboarding"],
       },
       {
@@ -213,11 +213,11 @@ export const timelineData: TimelineYear[] = [
         title: "Azure Key Vault Secret Management (SOC2)",
         date: "May 2023",
         description:
-          "Migrated all service secrets from plaintext EDN config to Azure Key Vault with startup-time injection via Managed Identity. Key milestone toward SOC2 compliance.",
+          "Centralized service secrets in Azure Key Vault with startup-time injection via Managed Identity. Key milestone toward SOC2 compliance.",
         tags: ["Azure Key Vault", "Security", "SOC2", "Managed Identity"],
       },
       {
-        title: "Kubernetes Migration — Node.js Services to AKS",
+        title: "Kubernetes Migration - Node.js Services to AKS",
         date: "Jul 2023",
         description:
           "Led the migration of production Node.js services from Azure App Services to AKS. Version-locked Dockerfiles, revamped Jenkins pipelines, Helm charts with Secret Provider Class, ArgoCD per-service apps. Coordinated staged production rollouts and wrote full documentation.",
@@ -238,7 +238,7 @@ export const timelineData: TimelineYear[] = [
         tags: ["Prometheus", "Grafana", "AlertManager", "Slack"],
       },
       {
-        title: "BFCM 2023 — First Scale Event",
+        title: "BFCM 2023 - First Scale Event",
         date: "Nov 2023",
         description:
           "Prepared BFCM 2023 infrastructure using Terraform. Provisioned and configured BFCM nodes, supported deployment operations during code freeze, monitored and handled events.",
@@ -253,9 +253,9 @@ export const timelineData: TimelineYear[] = [
     highlights: [
       {
         title: "Head of Daksh SoC (School of Computing Events)",
-        date: "2022–2023",
+        date: "2022 - 2023",
         description:
-          "Led the events team for Daksh and Utsav 2023 — SASTRA's flagship tech festivals. Mentored juniors, managed logistics, and coordinated with administration.",
+          "Led the events team for Daksh and Utsav 2023, SASTRA's flagship tech festivals. Mentored juniors, managed logistics, and coordinated with administration.",
         tags: ["Leadership", "Event Management", "Mentorship"],
       },
       {
@@ -266,11 +266,11 @@ export const timelineData: TimelineYear[] = [
         tags: ["Cybersecurity", "Technical Writing", "Community"],
       },
       {
-        title: "Core Team — Team 1nf1n1ty (Cybersecurity)",
+        title: "Core Team - Team 1nf1n1ty (Cybersecurity)",
         date: "2022",
         description:
-          "Represented SASTRA's official cybersecurity team in national CTFs. Top 5 rank in India. Specialized in forensics, cryptography, and network exploitation.",
-        tags: ["CTF", "Cybersecurity", "Forensics", "Cryptography"],
+          "Represented SASTRA's official cybersecurity team in national CTFs. Top 5 rank in India. Specialized in cryptography and network exploitation.",
+        tags: ["CTF", "Cybersecurity", "Cryptography"],
       },
     ],
   },
@@ -290,7 +290,7 @@ export const timelineData: TimelineYear[] = [
         title: "Foundations in Technology",
         date: "2021",
         description:
-          "Began exploring programming, Linux, and basic cybersecurity — the foundations for everything that followed.",
+          "Began exploring programming, Linux, and basic cybersecurity, the foundations for everything that followed.",
         tags: ["Linux", "Networking", "Foundations"],
       },
     ],

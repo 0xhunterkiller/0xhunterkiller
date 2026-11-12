@@ -57,7 +57,7 @@ never renders them inline, so their design is free to clash with the portfolio's
 - `promotions` — career arc: Intern → ASE → SWE I → Sr. SWE I (all at Swym)
 - `milestones` — expandable achievement cards on the About page (highlight: true for cyan accent)
 - `skillClusters` — skills grouped by domain (6 clusters)
-- `projects` — notable projects (featured: true for Alfred)
+- `projects` — notable projects (featured: true for the internal AI ops assistant)
 - `education` — OMSCS (In Progress) + SASTRA B.Tech
 - `certifications` — 9 certs with optional credly/coursera links
 
@@ -81,7 +81,7 @@ Each highlight: `{ title, date?, description?, tags?, link? }`.
 
 | Route | Component | Notes |
 |-------|-----------|-------|
-| `/` | `app/page.tsx` | Homepage — hero, bio, CTAs, Alfred feature card |
+| `/` | `app/page.tsx` | Homepage — hero, bio, CTAs, featured project card |
 | `/me` | `components/pages/MeComp.tsx` | About — arc, milestones, skills, education, projects, certs, writing |
 | `/me/timeline` | `components/pages/TimelineComp.tsx` | Full detailed timeline from timelineData.ts |
 | `/blog` | `components/pages/BlogComp.tsx` | Blog listing with search + tag filter |
@@ -97,7 +97,7 @@ Resume links to Google Docs export URL (PDF download) — configured in `data/co
 
 - **Current role:** Senior Software Engineer I @ Swym Corporation (promoted Mar 2026)
 - **3 promotions in 3 years:** Intern (Jan 2023) → ASE (Jul 2023) → SWE I (Jan 2025) → Sr. SWE I (Mar 2026)
-- **Flagship project:** Alfred — internal AI ops assistant built in ~9 days (Apr 2026). Gemini 2.5 Flash + MCP + Kubernetes + Slack + Redis Streams.
+- **Flagship project:** internal AI ops assistant built in ~9 days (Apr 2026). Gemini + MCP + Kubernetes + Slack + Redis Streams. Never use its internal codename; see `.context/content-rules.md`.
 - **Scale:** Handled BFCM 2025 at 1.01M peak RPM on Kubernetes
 - **OMSCS:** Pursuing MS CS at Georgia Tech (in progress) — do not mention specific courses
 - **Writing:** 22 articles across Medium, LinkedIn, Substack

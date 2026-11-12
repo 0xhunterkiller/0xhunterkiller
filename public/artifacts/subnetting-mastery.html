@@ -502,11 +502,11 @@ need   2 → /30  (  2 usable)  → <span class="g">192.168.10.228/30</span>   .
     <section id="cloud">
       <h2><span class="n">13</span>Where this actually bites you in prod</h2>
       <div class="section-rule"></div>
-      <p>This isn't an exam topic for you — it's the thing behind half your incidents. A few translations into your world:</p>
+      <p>This isn't an exam topic for you — it's the thing behind a lot of real production issues. A few translations into cloud terms:</p>
       <ul class="tight">
         <li><strong>VNet / subnet sizing.</strong> A VNet is just a CIDR (say <code>10.20.0.0/16</code>); each subnet carves a slice. Size a subnet too tight and you run out of IPs mid-scale-out — the node pool can't get addresses and pods go <code>Pending</code>.</li>
-        <li><strong>AKS / pod CIDRs.</strong> In Azure CNI every <em>pod</em> consumes a real subnet IP, so a <code>/24</code> node subnet (254 usable) can be exhausted by a couple of busy nodes. The "careful IP planning" you did during the AGIC pod-IP-update incident is exactly §10 VLSM thinking — carving non-overlapping subnets sized to real pod density.</li>
-        <li><strong>App Gateway subnets.</strong> AGIC wants headroom in its dedicated subnet; an undersized one is why pod-IP updates stall. Knowing block size at a glance tells you instantly whether a <code>/27</code> can survive a scale event.</li>
+        <li><strong>AKS / pod CIDRs.</strong> In Azure CNI every <em>pod</em> consumes a real subnet IP, so a <code>/24</code> node subnet (254 usable) can be exhausted by a couple of busy nodes. Planning those subnets is exactly §10 VLSM thinking — carving non-overlapping subnets sized to real pod density.</li>
+        <li><strong>App Gateway subnets.</strong> AGIC wants headroom in its dedicated subnet. Knowing block size at a glance tells you instantly whether a <code>/27</code> can survive a scale event.</li>
         <li><strong>Route tables &amp; NSGs.</strong> A rule scoped to <code>10.20.0.0/22</code> covers four <code>/24</code>s — that's §11 summarization. Get the prefix wrong and you either leak access or black-hole traffic.</li>
         <li><strong>Peering overlap.</strong> Two VNets that both use <code>10.0.0.0/16</code> can't peer. Disciplined allocation from one parent block is what prevents the collision.</li>
       </ul>

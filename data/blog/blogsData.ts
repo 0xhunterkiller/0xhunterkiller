@@ -14,7 +14,7 @@ export const blogs: BlogPost[] = [
   {
     title: "What are Distributed Systems?",
     description:
-      "A beginner-friendly breakdown of distributed systems and why they’re the backbone of cloud infrastructure.",
+      "A beginner-friendly breakdown of distributed systems and why they're the backbone of cloud infrastructure.",
     tags: ["distributed-systems", "devops"],
     source: "medium",
     url: "https://medium.com/@saaisudarsanan/what-are-distributed-systems-d1310dc630ef",
@@ -31,7 +31,7 @@ export const blogs: BlogPost[] = [
   {
     title: "Residual Networks",
     description:
-      "An intuitive walkthrough of ResNets — understanding how skip connections changed AI forever.",
+      "An intuitive walkthrough of ResNets: understanding how skip connections changed AI forever.",
     tags: ["AI"],
     source: "medium",
     url: "https://medium.com/@saaisudarsanan/residual-networks-dd25bda5daa9",
@@ -39,7 +39,7 @@ export const blogs: BlogPost[] = [
   {
     title: "Why Image Processing?",
     description:
-      "The first part of the Image Processing series — introducing digital image processing and its real-world impact.",
+      "The first part of the Image Processing series, introducing digital image processing and its real-world impact.",
     tags: ["image-processing"],
     source: "medium",
     url: "https://medium.com/@saaisudarsanan/digital-image-processing-2-494085e2e09",
@@ -63,7 +63,7 @@ export const blogs: BlogPost[] = [
   {
     title: "What are Convolutional Neural Networks?",
     description:
-      "Breaking down CNNs — the architecture powering modern computer vision.",
+      "Breaking down CNNs: the architecture powering modern computer vision.",
     tags: ["image-processing", "AI"],
     source: "medium",
     url: "https://medium.com/@saaisudarsanan/what-are-convolutional-neural-networks-ee93fabfaaa5",
@@ -88,7 +88,7 @@ export const blogs: BlogPost[] = [
 
   // --- LinkedIn Newsletter ---
   {
-    title: "AI, UI, MCP and Beyond — How to Run Everything Locally",
+    title: "AI, UI, MCP and Beyond - How to Run Everything Locally",
     description:
       "A run through how to setup a local UI, MCP and AI and completely remove the need for any LLM Provider",
     tags: ["AI"],
@@ -106,7 +106,7 @@ export const blogs: BlogPost[] = [
   {
     title: "Dear AI, Where's all the money going?",
     description:
-      "An exploration of AI economics — tracing how funding, hype, and real-world value intersect.",
+      "An exploration of AI economics: tracing how funding, hype, and real-world value intersect.",
     tags: ["AI", "economics"],
     source: "linkedin",
     url: "https://www.linkedin.com/pulse/dear-ai-wheres-all-money-going-saai-sudarsanan-d-7pcjc",
@@ -114,7 +114,7 @@ export const blogs: BlogPost[] = [
   {
     title: "HTTPS: Built on Trust Issues",
     description:
-      "Demystifying HTTPS and SSL — understanding why the internet’s security model is both genius and flawed.",
+      "Demystifying HTTPS and SSL: understanding why the internet's security model is both genius and flawed.",
     tags: ["cybersecurity"],
     source: "linkedin",
     url: "https://www.linkedin.com/pulse/https-built-trust-issues-saai-sudarsanan-d-qtk5c",
@@ -139,7 +139,7 @@ export const blogs: BlogPost[] = [
   {
     title: "Set It. Forget It. Automate It. With Cron",
     description:
-      "A simple take on automation with cron — the unsung hero of every reliable system.",
+      "A simple take on automation with cron, the unsung hero of every reliable system.",
     tags: ["devops"],
     source: "linkedin",
     url: "https://www.linkedin.com/pulse/set-forget-automate-cron-saai-sudarsanan-d-pebrc",
@@ -165,8 +165,8 @@ export const blogs: BlogPost[] = [
   {
     title: "Midnight Mayhem: Lessons from a 2 AM Outage",
     description:
-    "A real-world account of debugging an outage — lessons on reliability, calm under pressure, and team coordination.",
-    tags: ["incident-response"],
+    "A real-world account of debugging an outage: lessons on reliability, calm under pressure, and team coordination.",
+    tags: ["reliability"],
     source: "substack",
     url: "https://stories.getswym.com/p/midnight-mayhem-lessons-from-a-2",
     featured: true

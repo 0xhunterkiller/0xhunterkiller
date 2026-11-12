@@ -73,16 +73,16 @@ export const promotions: Promotion[] = [
 
 export const milestones: Milestone[] = [
   {
-    id: "alfred",
+    id: "ai-ops-assistant",
     date: "Apr 2026",
     category: "AI / Platform",
-    title: "Alfred — Internal AI Ops Assistant",
+    title: "Internal AI Ops Assistant",
     summary:
       "Built Swym's AI operations assistant from scratch in ~9 days. Lives in Slack, thinks with Gemini.",
     details:
-      "Alfred sits in Slack. @mention it, it runs a Gemini 2.5 Flash agentic loop with access to production Kubernetes, Prometheus/Thanos, Jaeger, OpenSearch, ClickHouse, and GitHub. Features: thread-level short-term memory (JSONL per session, TTL eviction), long-term memory on a 4Gi persistent volume, human approval gates before sensitive ops, and proactive idle research every 15 min. Fully deployed on Kubernetes in the aiops namespace with GitHub Actions CI/CD for all three services (slack-integration, mcp-proxy, alfred-core).",
+      "Lives in Slack. @mention it and it runs a Gemini agentic loop that works through the team's observability data via the UCG to triage alerts and act as a first responder. Features: thread-level short-term memory with TTL eviction, long-term memory on a persistent volume, human approval gates before sensitive operations, and proactive idle research between requests. Deployed on Kubernetes with GitHub Actions CI/CD for each of its services.",
     tags: [
-      "Gemini 2.5 Flash",
+      "Gemini",
       "MCP",
       "FastMCP",
       "Kubernetes",
@@ -97,16 +97,16 @@ export const milestones: Milestone[] = [
     id: "bfcm-2025",
     date: "Nov 2025",
     category: "Reliability / Scale",
-    title: "BFCM 2025 — 1.01M Peak RPM",
+    title: "BFCM 2025 - 1.01M Peak RPM",
     summary:
-      "Handled Black Friday / Cyber Monday peak traffic of 1.01M RPM on Kubernetes. Zero incidents.",
+      "Handled Black Friday / Cyber Monday peak traffic of 1.01M RPM on Kubernetes.",
     details:
-      "Led BFCM 2025 operations across all platform services on Kubernetes with full observability. Coordinated capacity planning, set up pre-BFCM readiness checklists, and resolved a live production incident caused by slow AGIC pod IP updates — migrated pods to a different app gateway and provisioned new subnets after careful IP planning. Peak traffic: 1.01 million requests per minute.",
+      "Led BFCM 2025 operations across all platform services on Kubernetes with full observability. Coordinated capacity planning, set up pre-BFCM readiness checklists, and resolved production issues live during the peak. Peak traffic: 1.01 million requests per minute.",
     tags: [
       "Kubernetes",
       "Azure",
       "Observability",
-      "Incident Response",
+      "Production Operations",
       "Capacity Planning",
     ],
     highlight: true,
@@ -131,18 +131,18 @@ export const milestones: Milestone[] = [
   },
   {
     id: "full-cluster-migration",
-    date: "Jun–Sep 2025",
+    date: "Jun - Sep 2025",
     category: "Infrastructure",
-    title: "Full Infrastructure Modernization — 3 New AKS Clusters",
+    title: "Full Infrastructure Modernization - 3 New AKS Clusters",
     summary:
-      "Designed and migrated all Swym workloads to 3 new AKS clusters — prod, staging, ops — built from scratch.",
+      "Designed and migrated all Swym workloads to 3 new AKS clusters (prod, staging, ops) built from scratch.",
     details:
-      "Built 3 new AKS clusters (prod, staging, operations) with properly configured workload identities, cluster identities, Virtual Networks, and DNS Zones. Set up new ArgoCD with Azure AD SSO. Configured a new FluentBit agent-aggregator architecture for high-throughput log shipping. Migrated all applications using v2 Helm charts. Set up new Prometheus, Grafana, Alertmanager, Teleport, and Appsmith from scratch on the new cluster.",
+      "Built 3 new AKS clusters (prod, staging, operations) with properly configured workload identities, cluster identities, Virtual Networks, and DNS Zones. Set up new ArgoCD with Azure AD SSO. Configured a new FluentBit agent-aggregator architecture for high-throughput log shipping. Migrated all applications using new Helm charts. Set up new Prometheus, Grafana, Alertmanager, Teleport, and Appsmith from scratch on the new cluster.",
     tags: [
       "AKS",
       "Azure",
       "ArgoCD",
-      "Helm v2",
+      "Helm",
       "FluentBit",
       "Terraform",
       "Workload Identity",
@@ -150,26 +150,26 @@ export const milestones: Milestone[] = [
     ],
   },
   {
-    id: "ag4c-migration",
+    id: "app-gateway-for-containers",
     date: "Feb 2026",
     category: "Infrastructure / Cost",
-    title: "AG4C Migration — $120/day Saved",
+    title: "Application Gateway for Containers Migration - $120/day Saved",
     summary:
-      "Migrated swym-store (all tiers) to Azure Application Gateway for Containers, cutting $120/day in infra costs.",
+      "Moved the core customer-facing application onto Azure Application Gateway for Containers, cutting $120/day in infra costs.",
     details:
-      "Installed and configured Azure Application Gateway for Containers (AG4C) using the Kubernetes Gateway API. Provisioned 4 AG4C instances with full Gateway API configuration, safe TLS policies, and certificates. Migrated swym-store (all tiers) from the previous app gateway setup to AG4C. Saved $120/day in infrastructure costs.",
-    tags: ["Azure AG4C", "Gateway API", "Kubernetes", "TLS", "Cost Optimization"],
+      "Installed and configured Azure Application Gateway for Containers using the Kubernetes Gateway API, with full Gateway API configuration, TLS policies, and certificates. Migrated the core customer-facing application from the previous app gateway setup. Saved $120/day in infrastructure costs.",
+    tags: ["Application Gateway for Containers", "Gateway API", "Kubernetes", "TLS", "Cost Optimization"],
   },
   {
-    id: "mcp-gateway",
+    id: "ucg",
     date: "Mar 2026",
     category: "AI / Observability",
-    title: "MCP-Gateway for Observability",
+    title: "UCG - Unified Context Gateway",
     summary:
-      "Unified MCP server exposing Jaeger, OpenSearch, and Prometheus as one AI-accessible endpoint with PII redaction.",
+      "One MCP endpoint that gives AI agents scoped access to traces, logs, and metrics, with PII redaction built in.",
     details:
-      "Built a FastMCP-based gateway that exposes Jaeger, OpenSearch, and Prometheus as a single MCP server for AI agents. Supports namespace filtering via URL params so agents can scope their tool access. Includes redaction middleware that sanitizes PII from Kubernetes, Jaeger, and OpenSearch responses before they reach the LLM. Serves as the observability tool backbone for Alfred and the AI auto-rightsizing agent.",
-    tags: ["MCP", "FastMCP", "Jaeger", "Prometheus", "OpenSearch", "Python", "PII Redaction"],
+      "Built the UCG (Unified Context Gateway) on FastMCP: a single MCP server that brings the team's observability data together for AI agents. Each agent can scope the tools it sees, and redaction middleware strips PII from responses before they reach the LLM. It is the shared tool layer behind the AI ops assistant and the AI auto-rightsizing agent.",
+    tags: ["MCP", "FastMCP", "Observability", "Python", "PII Redaction"],
   },
   {
     id: "zero-downtime",
@@ -177,9 +177,9 @@ export const milestones: Milestone[] = [
     category: "Reliability",
     title: "Zero Failed Requests During Deployments",
     summary:
-      "Eliminated deployment-related failed requests on swym-store by tuning readiness probes, preStop hooks, and lifecycle delays.",
+      "Zero failed requests during deployments of the core application, through tuned readiness probes, preStop hooks, and lifecycle delays.",
     details:
-      "Tracked down the root cause: the readiness probe was passing before all application endpoints were ready to serve traffic. Tuned readinessProbeDelay, initialReadyDelay, and preStop hook timing. Worked with AGIC annotations and Kubernetes lifecycle hooks to ensure graceful traffic draining. Result: zero failed requests during any swym-store deployment.",
+      "Tuned readiness probe delays and preStop hook timing so traffic only reaches pods that are fully ready and drains cleanly on shutdown, using AGIC annotations and Kubernetes lifecycle hooks. Result: zero failed requests during deployments of the core application.",
     tags: [
       "Kubernetes",
       "Deployment Strategy",
@@ -202,13 +202,13 @@ export const milestones: Milestone[] = [
   },
   {
     id: "otel-clojure",
-    date: "May–Jul 2024",
+    date: "May - Jul 2024",
     category: "Observability",
     title: "Custom OTel Clojure SDK + Jaeger at 215M Spans/15h",
     summary:
       "Wrote a Clojure library wrapping the Java OTel SDK. Deployed Jaeger with Kafka buffer handling 215M spans in 15 hours.",
     details:
-      "Built a custom Clojure library using Java interop to wrap the Java OpenTelemetry SDK. Instrumented critical business flows across the organization. Set up Jaeger Operator with Kafka (via Strimzi Operator) as an intermediary buffer between the collector and OpenSearch — solving span loss under OpenSearch load. The system processed 215,382,693 spans in 15 hours.",
+      "Built a custom Clojure library using Java interop to wrap the Java OpenTelemetry SDK. Instrumented critical business flows across the organization. Set up Jaeger Operator with Kafka (via Strimzi Operator) as an intermediary buffer between the collector and OpenSearch so spans survive bursts of load. The system processed 215,382,693 spans in 15 hours.",
     tags: [
       "OpenTelemetry",
       "Clojure",
@@ -234,11 +234,11 @@ export const milestones: Milestone[] = [
     id: "k8s-migration-2023",
     date: "Jul 2023",
     category: "Infrastructure",
-    title: "Kubernetes Migration — Node.js Services to AKS",
+    title: "Kubernetes Migration - Node.js Services to AKS",
     summary:
       "Led the migration of production Node.js services from Azure App Services to AKS. Built all Helm charts, pipelines, and ArgoCD deployments.",
     details:
-      "Evaluated the case for Kubernetes vs Azure App Services (cost, scalability, operational efficiency). Wrote optimized, version-locked Dockerfiles to prevent supply chain attacks. Revamped Jenkins build and deploy pipelines for container workflows. Wrote Helm charts integrated with Secret Provider Class for secure secrets management. Configured ArgoCD applications per service. Coordinated safe, staged production migrations and documented the entire process with KT sessions for the team.",
+      "Evaluated the case for Kubernetes vs Azure App Services (cost, scalability, operational efficiency). Wrote optimized, version-locked Dockerfiles for reproducible, supply-chain-safe builds. Revamped Jenkins build and deploy pipelines for container workflows. Wrote Helm charts integrated with Secret Provider Class for secure secrets management. Configured ArgoCD applications per service. Coordinated safe, staged production migrations and documented the entire process with KT sessions for the team.",
     tags: ["Kubernetes", "AKS", "Helm", "ArgoCD", "Jenkins", "Docker", "Azure Key Vault", "CI/CD"],
   },
   {
@@ -247,9 +247,9 @@ export const milestones: Milestone[] = [
     category: "Security / Compliance",
     title: "Azure Key Vault Secret Management (SOC2)",
     summary:
-      "Migrated all service secrets from plaintext EDN config to Azure Key Vault with secure startup-time injection.",
+      "Centralized service secrets in Azure Key Vault with secure startup-time injection.",
     details:
-      "Service secrets were stored as plaintext in EDN configuration files on VMs — a significant security risk. Designed and implemented a secure system using Azure Managed Identity to pull secrets from Key Vault at startup, injecting them into the service environment. Aligned with Shopify's data protection policy and was a key milestone on the path to SOC2 compliance.",
+      "Designed and implemented a system that uses Azure Managed Identity to pull secrets from Key Vault at startup and inject them into the service environment. Aligned with Shopify's data protection policy and a key milestone on the path to SOC2 compliance.",
     tags: ["Azure Key Vault", "Security", "SOC2", "Clojure", "Managed Identity"],
   },
 ];
@@ -259,7 +259,7 @@ export const skillClusters: SkillCluster[] = [
     name: "Infrastructure & Orchestration",
     skills: [
       "Kubernetes (AKS)",
-      "Helm v2",
+      "Helm",
       "ArgoCD",
       "Argo Rollouts",
       "Docker",
@@ -279,14 +279,14 @@ export const skillClusters: SkillCluster[] = [
       "FluentBit / Fluentd",
       "OpenSearch",
       "Alertmanager",
-      "Incident Response",
+      "Production Operations",
     ],
   },
   {
     name: "Cloud & Networking",
     skills: [
       "Azure Cloud (AKS, VMSS, VNet)",
-      "Azure AG4C",
+      "Application Gateway for Containers",
       "Gateway API",
       "Networking & Load Balancing",
       "Azure Key Vault",
@@ -297,7 +297,7 @@ export const skillClusters: SkillCluster[] = [
     name: "AI & Automation",
     skills: [
       "MCP / FastMCP",
-      "Gemini 2.5 Flash",
+      "Gemini",
       "LangGraph",
       "LangChain",
       "AI Agents",
@@ -323,8 +323,7 @@ export const skillClusters: SkillCluster[] = [
     skills: [
       "SOC2 Compliance",
       "Secret Management",
-      "Vulnerability Analysis",
-      "Penetration Testing",
+      "Security Remediation",
       "CEH",
       "ISC2 CC",
     ],
@@ -333,19 +332,19 @@ export const skillClusters: SkillCluster[] = [
 
 export const projects: Project[] = [
   {
-    name: "Alfred",
-    desc: "Internal AI ops assistant for Swym — Gemini 2.5 Flash agentic loop with MCP tool access to production Kubernetes, Prometheus, Jaeger, OpenSearch, and GitHub. Thread-level and long-term memory, human approval gates, proactive idle research. Built in ~9 days. Deployed on Kubernetes.",
-    tags: ["Gemini 2.5 Flash", "MCP", "Kubernetes", "Python", "Redis Streams", "Slack"],
+    name: "Internal AI Ops Assistant",
+    desc: "Swym's AI ops assistant in Slack: a Gemini agentic loop that uses the UCG for observability context to triage alerts and act as a first responder. Thread-level and long-term memory, human approval gates, proactive idle research. Built in ~9 days. Deployed on Kubernetes.",
+    tags: ["Gemini", "MCP", "Kubernetes", "Python", "Redis Streams", "Slack"],
     featured: true,
   },
   {
-    name: "MCP-Gateway",
-    desc: "Unified FastMCP gateway exposing Jaeger, OpenSearch, and Prometheus as one AI tool endpoint. Supports namespace filtering and includes PII redaction middleware before responses reach the LLM.",
+    name: "UCG (Unified Context Gateway)",
+    desc: "A single FastMCP gateway that gives AI agents scoped access to observability data, with PII redaction middleware that cleans responses before they reach the LLM.",
     tags: ["MCP", "FastMCP", "Observability", "Python", "PII Redaction"],
   },
   {
     name: "ilogu3000",
-    desc: "Benchmarking suite for Clojure logging frameworks. Identified significant CPU overhead from pformat pretty-printing and proved the fix — reducing log size and JVM GC pressure in production.",
+    desc: "Benchmarking suite for Clojure logging frameworks. Identified significant CPU overhead from pformat pretty-printing and proved the fix, reducing log size and JVM GC pressure in production.",
     tags: ["Clojure", "JVM", "Benchmarking", "Java VisualVM"],
     link: "https://github.com/0xhunterkiller/ilogu3000",
   },
@@ -361,13 +360,13 @@ export const education: Education[] = [
     degree: "Master of Science, Computer Science (OMSCS)",
     institution: "Georgia Institute of Technology",
     status: "In Progress",
-    period: "2025 – Present",
+    period: "2025 - Present",
   },
   {
     degree: "B.Tech, Information Technology",
     institution: "SASTRA Deemed University",
     status: "Graduated",
-    period: "2019 – 2023",
+    period: "2019 - 2023",
   },
 ];
 

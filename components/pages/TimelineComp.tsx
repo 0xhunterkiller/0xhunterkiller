@@ -22,7 +22,7 @@ export default function Timeline() {
           href="/me"
           className="inline-flex items-center gap-1 font-mono text-xs text-blue-400/60 hover:text-blue-300 transition-colors mt-4"
         >
-          ← Back to About
+          Back to About
         </Link>
       </div>
 
@@ -91,7 +91,7 @@ export default function Timeline() {
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1 font-mono text-xs text-blue-400/60 hover:text-blue-300 transition-colors mt-3"
                           >
-                            {item.link.label} ↗
+                            {item.link.label}
                           </a>
                         )}
                       </div>
@@ -110,7 +110,7 @@ export default function Timeline() {
           href="/me"
           className="font-mono text-xs text-gray-700 hover:text-gray-500 transition-colors"
         >
-          ← Back to About
+          Back to About
         </Link>
       </div>
     </main>

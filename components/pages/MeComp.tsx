@@ -138,12 +138,12 @@ function HandlePopover() {
               <div className="space-y-3 text-xs text-gray-400 leading-relaxed">
                 <div>
                   <span className="font-mono text-cyan-400 font-bold">0x</span>
-                  {" "}— the hexadecimal prefix in programming and hacker culture.
-                  Denotes base-16 notation — the language of memory addresses and machine code.
+                  {" "}- the hexadecimal prefix in programming and hacker culture.
+                  Denotes base-16 notation, the language of memory addresses and machine code.
                 </div>
                 <div>
                   <span className="font-mono text-cyan-400 font-bold">hunterkiller</span>
-                  {" "}— a military unit in irregular warfare that splits reconnaissance and
+                  {" "}- a military unit in irregular warfare that splits reconnaissance and
                   engagement between separate elements: one finds the target, the other
                   eliminates it.{" "}
                   <a
@@ -153,7 +153,7 @@ function HandlePopover() {
                     className="text-blue-400 hover:text-blue-300 transition-colors"
                     onClick={(e) => e.stopPropagation()}
                   >
-                    Wikipedia ↗
+                    Wikipedia
                   </a>
                 </div>
               </div>
@@ -182,14 +182,14 @@ export default function AboutMe() {
         </h1>
         <p className="text-gray-500 mt-3 max-w-2xl text-base leading-relaxed">
           Senior Software Engineer I at Swym Corporation. Three years of Kubernetes,
-          observability, and platform engineering — now building AI ops tooling.
+          observability, and platform engineering, now building AI ops tooling.
           Pursuing OMSCS at Georgia Tech.
         </p>
         <Link
           href="/me/timeline"
           className="inline-flex items-center gap-1 font-mono text-xs text-blue-400/60 hover:text-blue-300 transition-colors mt-4"
         >
-          View full detailed timeline →
+          View full detailed timeline
         </Link>
       </section>
 
@@ -197,7 +197,7 @@ export default function AboutMe() {
       <section>
         <SectionHeader
           label="The Arc"
-          sub="Intern → Senior SWE I in 3 years"
+          sub="Intern to Senior SWE I in 3 years"
         />
         <div className="relative pt-2">
           {/* Connecting line */}
@@ -250,8 +250,8 @@ export default function AboutMe() {
             className="mt-4 font-mono text-xs text-gray-700 hover:text-gray-500 transition-colors"
           >
             {showAllMilestones
-              ? "↑ collapse"
-              : `↓ show ${milestones.length - 6} more`}
+              ? "collapse"
+              : `show ${milestones.length - 6} more`}
           </button>
         )}
       </section>
@@ -429,7 +429,7 @@ export default function AboutMe() {
           href="/blog"
           className="inline-flex items-center gap-1 font-mono text-xs text-blue-400/60 hover:text-blue-300 transition-colors mt-4"
         >
-          View all 22 articles →
+          View all 22 articles
         </Link>
       </section>
     </main>
