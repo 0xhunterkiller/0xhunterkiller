@@ -1,5 +1,18 @@
 # CLAUDE.md — 0xhunterkiller Portfolio
 
+## Content rules (highest priority)
+
+Before changing anything in `data/` or any page text, read `.context/content-rules.md` and follow it. It overrides every other rule in this file. If that file is missing, do not add or change content; ask Saai.
+
+## Plain characters only
+
+All site text (data files, components, metadata) uses plain ASCII punctuation:
+
+- No arrows. Write "to" ("Intern to ASE", "25 to 3 min").
+- No em dashes or en dashes. Use a plain hyphen "-", including date ranges ("Jun - Sep 2025") and number ranges ("70-100 GB/day").
+- No curly quotes or apostrophes; use straight ' and ".
+- No other special symbols or emoji in content.
+
 ## Project Overview
 
 Static portfolio site for Saai Sudarsanan (handle: `0xhunterkiller`).
