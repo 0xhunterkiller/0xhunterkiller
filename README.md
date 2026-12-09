@@ -1,43 +1,55 @@
-## Hi 👋! My name is [0xhunterkiller](https://0xhunterkiller.kernel9.com)
-<img align="right" height="150" src="https://0xhunterkiller.kernel9.com/og/portfolio.png"  />
+<img align="right" width="140" src="https://0xhunterkiller.kernel9.com/og/portfolio.png" alt="" />
 
-I am a Cloud Engineer and I have only one skill, the skill to learn things quickly. I dabble in a lot of things, while mostly concentrating in `Cloud Computing`, I also have a good amount of knowledge in `Distributed Systems`, `Cybersecurity`,`Economics, Markets and Game Theory`,etc. 
+# 0xhunterkiller
 
-<b>I am looking for contributors to the Roadmaps section of the website. Please contribute.</b>
+**Saai Sudarsanan.** Platform engineer. I build and run the Kubernetes platform behind an e-commerce service that peaks above a million requests a minute, and I own what I build in production: reliability, cost, security and on-call.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="30" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="30" alt="jenkins logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="30" alt="argocd logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/clojure/clojure-original.svg" height="30" alt="clojure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-plain.svg" height="30" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo"  />
-</div>
+[![portfolio](https://img.shields.io/badge/portfolio-0xhunterkiller.kernel9.com-22d3ee?style=flat-square&labelColor=0d1b2e)](https://0xhunterkiller.kernel9.com)
+[![linkedin](https://img.shields.io/badge/linkedin-0xhunterkiller-22d3ee?style=flat-square&labelColor=0d1b2e&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/0xhunterkiller/)
+[![medium](https://img.shields.io/badge/medium-saaisudarsanan-22d3ee?style=flat-square&labelColor=0d1b2e&logo=medium&logoColor=white)](https://saaisudarsanan.medium.com/)
+[![discord](https://img.shields.io/badge/discord-say%20hi-22d3ee?style=flat-square&labelColor=0d1b2e&logo=discord&logoColor=white)](https://discord.com/users/723174965280768070)
 
-###
+<br clear="right" />
 
-<div align="left">
-  <a href="https://discord.com/users/723174965280768070" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/0xhunterkiller/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+```console
+$ kubectl describe engineer 0xhunterkiller
+Name:         Saai Sudarsanan
+Role:         Senior Software Engineer I @ Swym
+Status:       Running (intern to senior, three promotions in three years)
+Studying:     MS in Computer Science (Computing Systems), Georgia Tech OMSCS
+Certs:        CKA | CEH | ISC2 CC
+Spec:
+  platform:       Kubernetes (AKS), ArgoCD, Helm, KEDA, Gateway API, Terraform
+  observability:  Prometheus, Thanos, Grafana, OpenTelemetry, Jaeger, OpenSearch
+  languages:      Go, Python, C, Bash, Clojure
+  ai-infra:       LLM and MCP gateways, agent loops, self-hosted models, CUDA
+Events:
+  Type    Reason        Message
+  ----    ------        -------
+  Normal  PeakTraffic   Black Friday 2025 peaked at 1.01M RPM, platform up throughout
+  Normal  Shipped       An AI ops assistant that lives in Slack, built from scratch in ~9 days
+  Normal  Learning      Reading the kernel underneath it all, one syscall at a time
+```
 
-###
+### things i've built
 
-<br clear="both">
- 
-###
+- [**rash**](https://github.com/0xhunterkiller/rash): an allowlist-gated command runner for automation accounts and AI agents. C, one non-root user, an audit line for every run.
+- [**ilogu3000**](https://github.com/0xhunterkiller/ilogu3000): a benchmark of Clojure logging libraries. It showed pretty-printed log lines were costing real CPU in production.
+- [**simple-aws-gpu-lab**](https://github.com/0xhunterkiller/simple-aws-gpu-lab): a small EC2 GPU lab for self-hosting open-weights models and learning how inference runs.
+- [**protohackers-solutions**](https://github.com/0xhunterkiller/protohackers-solutions): network protocol puzzles from Protohackers, solved in Go.
+- [**turinglib**](https://github.com/0xhunterkiller/turinglib): a small Python library for building and simulating Turing machines.
+- [**security-practice-projects**](https://github.com/0xhunterkiller/security-practice-projects): a raw-packet port scanner, an ARP spoofing watcher and other security experiments.
+
+### things i've written
+
+- [kubectl Like a Pro: Commands That Save You in Production](https://www.linkedin.com/pulse/kubectl-like-pro-commands-save-you-production-saai-sudarsanan-d-klx2c)
+- [Midnight Mayhem: Lessons from a 2 AM Outage](https://stories.getswym.com/p/midnight-mayhem-lessons-from-a-2)
+- [Comparing Logging Solutions in Clojure](https://stories.getswym.com/p/comparing-different-logging-solutions)
+- [HTTPS: Built on Trust Issues](https://www.linkedin.com/pulse/https-built-trust-issues-saai-sudarsanan-d-qtk5c)
+- [Setup Jaeger Operator with OpenSearch for Kubernetes](https://medium.com/@saaisudarsanan/setup-jaeger-operator-with-opensearch-for-kubernetes-61739b0bb75c)
+
+Everything else is on [the blog](https://0xhunterkiller.kernel9.com/blog/). Written without AI.
+
+---
+
+<sub><i>Success is not final, failure is not fatal: it is the courage to continue that counts.</i></sub>
